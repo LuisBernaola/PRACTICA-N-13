@@ -1,0 +1,113 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background: #82dfb8;
+    padding: 20px;
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    
+}
+
+h1, h2 {
+    text-align: center;
+    color: #222;
+}
+
+/* Botones del menú */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.boton-1 { background-color: #6c5ce7; }
+.boton-2 { background-color: #db18bb; }
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
+
+/* Maquetación 02 */
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.caja {
+    flex: 1 1 calc(33% - 15px);
+    padding: 45px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.c1 { background: #ff7675; }
+.c2 { background: #74b9ff; }
+.c3 { background: #55efc4; }
+.c4 { background: #fab1a0; }
+.c5 { background: #a29bfe; }
+.c6 { background: #ffeaa7; color: #333; }
+
+/* Maquetación 03 */
+.contenedor2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.caja2 {
+    width: calc(33% - 15px);
+    padding: 45px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.a { background: #0984e3; }
+.b { background: #fd79a8; }
+.c { background: #00cec9; }
+.d { background: #e17055; }
+.e { background: #fdcb6e; color: #222; }
+.f { background: #6c5ce7; }
+
+
+.footer {
+    margin-top: 40px;
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    padding-bottom: 40px; /* aumenta más el espacio interno */
+}
+
+
+
+.volver:hover {
+    background: #0659a6;
+    transform: scale(1.05);
+}
